@@ -1,8 +1,8 @@
 {
  "schema": 2,
  "season": 2026,
- "current_week": 15,
- "data_as_of": "2026-12-19 17:32",
+ "current_week": 16,
+ "data_as_of": "2026-12-24 01:06",
  "default_basis": "2026",
  "bases": [
   {
@@ -146,6 +146,19 @@
    "data_as_of": "2026-12-19 17:32",
    "first_gameday": "2026-12-17",
    "last_gameday": "2026-12-21",
+   "bases": [
+    "2026",
+    "2025",
+    "total"
+   ]
+  },
+  {
+   "week": 16,
+   "games": 16,
+   "file": "week-16.json",
+   "data_as_of": "2026-12-24 01:06",
+   "first_gameday": "2026-12-24",
+   "last_gameday": "2026-12-28",
    "bases": [
     "2026",
     "2025",
